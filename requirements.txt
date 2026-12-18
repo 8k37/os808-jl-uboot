@@ -1,0 +1,6 @@
+# Python-пакеты для скриптов tools/ и toneconv/
+# (ставятся в venv в корне репозитория: python -m venv .venv)
+pyyaml
+tqdm
+crcmod
+pycryptodomex

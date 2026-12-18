@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="820" viewBox="0 0 1060 820" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="1060" height="820" fill="#0e151c"/>
+
+  <text x="530" y="44" fill="#ffffff" font-size="26" font-weight="700" text-anchor="middle">ESP32-C3 SuperMini → OS-808 (JieLi AC69xx)</text>
+  <text x="530" y="72" fill="#8fa3b8" font-size="16" text-anchor="middle">нужны только три вывода: GPIO4, GPIO5 и GND</text>
+
+  <!-- board -->
+  <rect x="350" y="100" width="360" height="500" rx="18" fill="#1b3b2f" stroke="#3f6f57" stroke-width="2"/>
+  <text x="530" y="132" fill="#6f8f7c" font-size="14" text-anchor="middle" letter-spacing="2">ESP32-C3</text>
+  <text x="530" y="152" fill="#4d6b5b" font-size="12" text-anchor="middle">SuperMini</text>
+
+  <rect x="382" y="168" width="296" height="24" rx="6" fill="#16302a" stroke="#2b4d40" stroke-width="1"/>
+  <text x="530" y="185" fill="#3f6355" font-size="11" text-anchor="middle">антенна</text>
+
+  <!-- USB-C -->
+  <rect x="476" y="610" width="108" height="32" rx="9" fill="#2a3b4d" stroke="#4a6b8a" stroke-width="2"/>
+  <text x="530" y="632" fill="#9fc0dd" font-size="13" text-anchor="middle">USB-C → ПК</text>
+
+  <!-- ============ LEFT PINS ============ -->
+  <g>
+    <rect x="320" y="222" width="30" height="30" rx="4" fill="#5c3230" stroke="#8f5350" stroke-width="2"/>
+    <text x="362" y="243" fill="#b09090" font-size="15">5V</text>
+
+    <rect x="320" y="272" width="30" height="30" rx="4" fill="#1f8a4c" stroke="#57e08a" stroke-width="3"/>
+    <text x="362" y="294" fill="#7ef0a8" font-size="18" font-weight="700">GND</text>
+
+    <rect x="320" y="322" width="30" height="30" rx="4" fill="#4f4227" stroke="#807046" stroke-width="2"/>
+    <text x="362" y="343" fill="#bfae86" font-size="15">3V3</text>
+
+    <rect x="320" y="372" width="30" height="30" rx="4" fill="#a35a10" stroke="#ffb03a" stroke-width="3"/>
+    <text x="362" y="395" fill="#ffc266" font-size="20" font-weight="700">4</text>
+
+    <rect x="320" y="422" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="362" y="443" fill="#a7bccf" font-size="15">3</text>
+
+    <rect x="320" y="472" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="362" y="493" fill="#a7bccf" font-size="15">2</text>
+
+    <rect x="320" y="522" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="362" y="543" fill="#a7bccf" font-size="15">1</text>
+
+    <rect x="320" y="572" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="362" y="593" fill="#a7bccf" font-size="15">0</text>
+  </g>
+
+  <!-- ============ RIGHT PINS ============ -->
+  <g>
+    <rect x="710" y="222" width="30" height="30" rx="4" fill="#0f6b6b" stroke="#3ee0d0" stroke-width="3"/>
+    <text x="696" y="244" fill="#6ff0e0" font-size="20" font-weight="700" text-anchor="end">5</text>
+
+    <rect x="710" y="272" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="696" y="293" fill="#a7bccf" font-size="15" text-anchor="end">6</text>
+
+    <rect x="710" y="322" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="696" y="343" fill="#a7bccf" font-size="15" text-anchor="end">7</text>
+
+    <rect x="710" y="372" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="696" y="393" fill="#a7bccf" font-size="15" text-anchor="end">8</text>
+
+    <rect x="710" y="422" width="30" height="30" rx="4" fill="#3a3a4d" stroke="#8a8ab0" stroke-width="2"/>
+    <text x="696" y="444" fill="#b9b9d6" font-size="15" text-anchor="end">9</text>
+
+    <rect x="710" y="472" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="696" y="493" fill="#a7bccf" font-size="15" text-anchor="end">10</text>
+
+    <rect x="710" y="522" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="696" y="543" fill="#a7bccf" font-size="15" text-anchor="end">20</text>
+
+    <rect x="710" y="572" width="30" height="30" rx="4" fill="#2b3b4d" stroke="#4d6884" stroke-width="2"/>
+    <text x="696" y="593" fill="#a7bccf" font-size="15" text-anchor="end">21</text>
+  </g>
+
+  <!-- ============ LEFT CALLOUTS ============ -->
+  <path d="M320 287 H306" stroke="#57e08a" stroke-width="3" fill="none"/>
+  <text x="298" y="280" fill="#7ef0a8" font-size="18" font-weight="700" text-anchor="end">GND</text>
+  <text x="298" y="302" fill="#9fd8b6" font-size="14" text-anchor="end">→ GND платы</text>
+  <text x="298" y="321" fill="#9fd8b6" font-size="14" text-anchor="end">жёлтый провод</text>
+
+  <path d="M320 387 H306" stroke="#ffb03a" stroke-width="3" fill="none"/>
+  <text x="298" y="380" fill="#ffc266" font-size="18" font-weight="700" text-anchor="end">GPIO4</text>
+  <text x="298" y="402" fill="#ffd79a" font-size="14" text-anchor="end">→ DP (D+) платы</text>
+  <text x="298" y="421" fill="#ffd79a" font-size="14" text-anchor="end">зелёный провод</text>
+
+  <!-- ============ RIGHT CALLOUTS ============ -->
+  <path d="M740 237 H754" stroke="#3ee0d0" stroke-width="3" fill="none"/>
+  <text x="762" y="230" fill="#6ff0e0" font-size="18" font-weight="700">GPIO5</text>
+  <text x="762" y="252" fill="#9fe8e0" font-size="14">→ DM (D−) платы</text>
+  <text x="762" y="271" fill="#9fe8e0" font-size="14">белый провод</text>
+
+  <path d="M740 437 H754" stroke="#8a8ab0" stroke-width="2" fill="none"/>
+  <text x="762" y="431" fill="#b9b9d6" font-size="15" font-weight="700">GPIO9</text>
+  <text x="762" y="452" fill="#a0a0c0" font-size="13">кнопка BOOT</text>
+  <text x="762" y="470" fill="#a0a0c0" font-size="13">повтор посылки</text>
+
+  <!-- ============ WIRE LEGEND ============ -->
+  <rect x="46" y="668" width="968" height="126" rx="12" fill="#16202b" stroke="#2c3f52" stroke-width="2"/>
+  <text x="70" y="696" fill="#cfe0ef" font-size="16" font-weight="700">Провода USB-кабеля</text>
+  <text x="70" y="718" fill="#7d8fa3" font-size="12">зачисти и прозвони тестером — цвета у разных кабелей отличаются</text>
+
+  <line x1="70" y1="742" x2="118" y2="742" stroke="#39c46a" stroke-width="9" stroke-linecap="round"/>
+  <text x="132" y="748" fill="#dcebf5" font-size="14"><tspan font-weight="700">зелёный</tspan> = D+ → DP → GPIO4</text>
+
+  <line x1="70" y1="768" x2="118" y2="768" stroke="#f2f5f8" stroke-width="9" stroke-linecap="round"/>
+  <text x="132" y="774" fill="#dcebf5" font-size="14"><tspan font-weight="700">белый</tspan> = D− → DM → GPIO5</text>
+
+  <line x1="470" y1="742" x2="518" y2="742" stroke="#e8c93f" stroke-width="9" stroke-linecap="round"/>
+  <text x="532" y="748" fill="#dcebf5" font-size="14"><tspan font-weight="700">жёлтый / чёрный</tspan> = GND → GND</text>
+
+  <line x1="470" y1="768" x2="518" y2="768" stroke="#e2493f" stroke-width="9" stroke-linecap="round"/>
+  <text x="532" y="774" fill="#ff9b93" font-size="14"><tspan font-weight="700">красный</tspan> = +5V VBUS — НЕ ПОДКЛЮЧАТЬ</text>
+
+  <text x="860" y="742" fill="#8fa3b8" font-size="12">5V и 3V3 ESP32</text>
+  <text x="860" y="760" fill="#8fa3b8" font-size="12">тоже не подключать</text>
+  <text x="860" y="778" fill="#8fa3b8" font-size="12">питание — свой USB</text>
+</svg>
